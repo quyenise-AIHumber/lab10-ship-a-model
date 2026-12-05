@@ -1,0 +1,55 @@
+{
+  "shipped_version": "v0002",
+  "candidate": "logistic_C_0.1",
+  "selection_rule": "Maximize validation F2. Treat scores within 0.01 F2 as practically close; break those ties by fewer false alarms. 0.01 is a policy tolerance, not statistical significance.",
+  "near_ties": [
+    "logistic_C_0.1",
+    "forest_depth_4",
+    "forest_depth_6",
+    "forest_depth_10"
+  ],
+  "baseline_validation": {
+    "val_accuracy": 0.7483333333333333,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "val_f2": 0.0,
+    "val_tp": 0,
+    "val_fp": 0,
+    "val_fn": 302,
+    "val_tn": 898
+  },
+  "validation": {
+    "val_accuracy": 0.8341666666666666,
+    "val_precision": 0.6501457725947521,
+    "val_recall": 0.7384105960264901,
+    "val_f2": 0.7188910380399742,
+    "val_tp": 223,
+    "val_fp": 120,
+    "val_fn": 79,
+    "val_tn": 778
+  },
+  "seed_summary": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_f2": 0.7315704410764381,
+    "min_f2": 0.7188910380399742,
+    "max_f2": 0.7482561826252377,
+    "mean_recall": 0.7571743929359823
+  },
+  "test": {
+    "test_accuracy": 0.8441666666666666,
+    "test_precision": 0.6726726726726727,
+    "test_recall": 0.7417218543046358,
+    "test_f2": 0.72680077871512,
+    "test_tp": 224,
+    "test_fp": 109,
+    "test_fn": 78,
+    "test_tn": 789
+  },
+  "data_fingerprint": "1682295f967da9593c102e6af3da4d47c875570579da6fb7985091640359ccf0",
+  "model_sha256": "88baea6f297765ce93a378d0e9a7f5e2ed6a8ae5a9ff7782612349305899f204",
+  "test_evaluated_once": true
+}
