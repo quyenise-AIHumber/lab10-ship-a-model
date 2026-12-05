@@ -1,0 +1,41 @@
+
+StationWatch - Lab 10 application verification
+
+1. APPLICATION STARTUP
+
+MODEL_ROOT = registry
+MODEL_VERSION = v0002
+
+Startup line:
+
+StationWatch started | version=v0002 | root=registry | URL=http://127.0.0.1:7860
+
+2. VALID PREDICTION
+
+Inputs:
+hour = 17
+weekday = 2
+temp_c = 20
+rain_mm = 0
+capacity = 19
+bikes_now = 2
+event_nearby = 1
+minutes_since_restock = 400
+
+Probability: 94.76
+Operational message: WARNING: Estimated shortage risk meets the stored threshold. Review the station for possible replenishment.
+
+3. INVALID INPUT
+
+Changed hour to 99.
+
+Application message:
+Input error: hour must be from 5 to 22
+
+4. MISSING MODEL VERSION
+
+MODEL_ROOT = registry
+MODEL_VERSION = v9999
+
+Startup message:
+STARTUP ERROR: Model version v9999 not found. Available: v0001, v0002
