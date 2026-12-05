@@ -1,0 +1,72 @@
+{
+  "version": "v0001",
+  "stage": "validation_only",
+  "candidate": "forest_depth_4",
+  "created_utc": "2026-12-05T14:42:35.523167+00:00",
+  "config": {
+    "seed": 42,
+    "model_type": "forest",
+    "logistic_c": 1.0,
+    "forest_max_depth": 4,
+    "warning_threshold": 0.35,
+    "runs_dir": "runs",
+    "registry_dir": "registry"
+  },
+  "validation_metrics": {
+    "val_accuracy": 0.8225,
+    "val_precision": 0.6212534059945504,
+    "val_recall": 0.7549668874172185,
+    "val_f2": 0.7238095238095238,
+    "val_tp": 228,
+    "val_fp": 139,
+    "val_fn": 74,
+    "val_tn": 759
+  },
+  "baseline_validation": {
+    "val_accuracy": 0.7483333333333333,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "val_f2": 0.0,
+    "val_tp": 0,
+    "val_fp": 0,
+    "val_fn": 302,
+    "val_tn": 898
+  },
+  "seed_summary": {
+    "seeds": [
+      42
+    ],
+    "mean_f2": 0.7238095238095238,
+    "min_f2": 0.7238095238095238,
+    "max_f2": 0.7238095238095238,
+    "mean_recall": 0.7549668874172185
+  },
+  "test_metrics": null,
+  "data_fingerprint": "1682295f967da9593c102e6af3da4d47c875570579da6fb7985091640359ccf0",
+  "dataset": {
+    "train": 3600,
+    "validation": 1200,
+    "test": 1200
+  },
+  "feature_names": [
+    "hour",
+    "weekday",
+    "temp_c",
+    "rain_mm",
+    "capacity",
+    "bikes_now",
+    "event_nearby",
+    "minutes_since_restock"
+  ],
+  "target_name": "runs_empty",
+  "git_commit": "eeed78a",
+  "library_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.4"
+  },
+  "model_file": "model.joblib",
+  "model_sha256": "68936a0c723df56b43e32ce5a0e60a10858fc5f8dc8bcc7a996a6964e6a351e6"
+}
