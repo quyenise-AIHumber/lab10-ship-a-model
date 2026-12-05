@@ -1,0 +1,94 @@
+{
+  "candidate": "logistic_C_0.1",
+  "settings": {
+    "model_type": "logistic",
+    "logistic_c": 0.1
+  },
+  "selection_rule": "Maximize validation F2. Treat scores within 0.01 F2 as practically close; break those ties by fewer false alarms. 0.01 is a policy tolerance, not statistical significance.",
+  "near_ties": [
+    "logistic_C_0.1",
+    "forest_depth_4",
+    "forest_depth_6",
+    "forest_depth_10"
+  ],
+  "validation": {
+    "val_accuracy": 0.8341666666666666,
+    "val_precision": 0.6501457725947521,
+    "val_recall": 0.7384105960264901,
+    "val_f2": 0.7188910380399742,
+    "val_tp": 223,
+    "val_fp": 120,
+    "val_fn": 79,
+    "val_tn": 778
+  },
+  "baseline_validation": {
+    "val_accuracy": 0.7483333333333333,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "val_f2": 0.0,
+    "val_tp": 0,
+    "val_fp": 0,
+    "val_fn": 302,
+    "val_tn": 898
+  },
+  "reference_seed": 42,
+  "reference_fingerprint": "1682295f967da9593c102e6af3da4d47c875570579da6fb7985091640359ccf0",
+  "config": {
+    "seed": 42,
+    "model_type": "logistic",
+    "logistic_c": 0.1,
+    "forest_max_depth": 6,
+    "warning_threshold": 0.35,
+    "runs_dir": "runs",
+    "registry_dir": "registry"
+  },
+  "seed_repeats": [
+    {
+      "seed": 42,
+      "fingerprint": "1682295f967da9593c102e6af3da4d47c875570579da6fb7985091640359ccf0",
+      "val_accuracy": 0.8341666666666666,
+      "val_precision": 0.6501457725947521,
+      "val_recall": 0.7384105960264901,
+      "val_f2": 0.7188910380399742,
+      "val_tp": 223,
+      "val_fp": 120,
+      "val_fn": 79,
+      "val_tn": 778
+    },
+    {
+      "seed": 43,
+      "fingerprint": "dd6cb8ba1c2a5e75438a57148ed880c3774f937ad1e0ecd4001c310bd82277f8",
+      "val_accuracy": 0.8341666666666666,
+      "val_precision": 0.6395663956639567,
+      "val_recall": 0.7814569536423841,
+      "val_f2": 0.7482561826252377,
+      "val_tp": 236,
+      "val_fp": 133,
+      "val_fn": 66,
+      "val_tn": 765
+    },
+    {
+      "seed": 44,
+      "fingerprint": "e0d08011dfeab5861d9e77953978477d0221a734fa6f96a3326cba1b897ec37a",
+      "val_accuracy": 0.8333333333333334,
+      "val_precision": 0.6448863636363636,
+      "val_recall": 0.7516556291390728,
+      "val_f2": 0.7275641025641025,
+      "val_tp": 227,
+      "val_fp": 125,
+      "val_fn": 75,
+      "val_tn": 773
+    }
+  ],
+  "seed_summary": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_f2": 0.7315704410764381,
+    "min_f2": 0.7188910380399742,
+    "max_f2": 0.7482561826252377,
+    "mean_recall": 0.7571743929359823
+  }
+}
